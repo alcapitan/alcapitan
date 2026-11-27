@@ -32,8 +32,9 @@
 
 ## 📈 GitHub Stats
   
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=alcapitan&rank_icon=github&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&theme=dracula)](https://github-stats-extended.vercel.app/api?username=alcapitan&rank_icon=github&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&theme=dracula)
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/wakatime?username=alcapitan&langs_count=6&theme=dracula)](https://wakatime.com/@alcapitan)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=alcapitan&rank_icon=github&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&theme=dracula)](https://github-stats-extended.vercel.app/api?username=alcapitan&rank_icon=github&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&theme=dracula)  
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/wakatime?username=e5ec5361-ffa2-40ab-be33-c6cb8baceaef&langs_count=6&theme=dracula)](https://wakatime.com/@e5ec5361-ffa2-40ab-be33-c6cb8baceaef)  
 
 ## 📬 Get in Touch
 
